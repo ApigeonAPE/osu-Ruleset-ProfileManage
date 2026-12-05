@@ -1,0 +1,28 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "osu.Game.Rulesets.ProfileManage/1.0.0": {
+        "runtime": {
+          "osu.Game.Rulesets.ProfileManage.dll": {}
+        },
+        "resources": {
+          "zh/osu.Game.Rulesets.ProfileManage.resources.dll": {
+            "locale": "zh"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "osu.Game.Rulesets.ProfileManage/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
