@@ -19,7 +19,7 @@
 
 ## 怎么用
 
-1. 下载整个仓库或者[最新版](https://github.com/ApigeonAPE/osu-Ruleset-ProfileManage/releases/latest)，也可以从[蓝奏云](https://wwbdo.lanzoue.com/ivYIS4ims56j)下载。
+1. 下载整个仓库或者[最新版](https://github.com/ApigeonAPE/osu-Ruleset-ProfileManage/releases/latest)，也可以从[蓝奏云（密码:8kna）](https://wwbdo.lanzoue.com/b0j208d8b)下载。
 2. 解压你下载的`osu-Ruleset-ProfileManage.zip`或者`ProfileManage-vXXXXXX.zip`。
 3. 把解压出来的所有东西放到`osu\rulesets`（osu! 默认路径是`%APPDATA%\osu\rulesets`）。
 4. 重启 osu!。
